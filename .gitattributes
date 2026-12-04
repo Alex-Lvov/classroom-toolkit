@@ -1,0 +1,17 @@
+# Правила переводов строк для репозитория classroom-toolkit
+# Bash-скрипты и конфиги — только LF: с CRLF bash на Linux падает
+# (": command not found",NetworkManager не примет конфиг).
+*.sh    text eol=lf
+*.conf  text eol=lf
+
+# PowerShell-скрипты — CRLF: привычно для Windows-редакторов,
+# PowerShell корректно читает оба варианта.
+*.ps1   text eol=crlf
+
+# Документация — перевод строк по умолчанию (auto)
+*.md    text
+*.txt   text
+
+# Учитываемые файлы, которых в репозитории быть не должно
+ip_leases.txt  -text
+ip_exclude.txt -text
